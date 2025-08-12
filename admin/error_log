@@ -1,0 +1,11 @@
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 2
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 2
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(): Failed opening 'head.php' for inclusion (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 2
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 139
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 139
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(): Failed opening 'head.php' for inclusion (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 139
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  strtoupper() expects parameter 1 to be string, array given in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 142
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 179
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(head.php): failed to open stream: No such file or directory in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 179
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  include(): Failed opening 'head.php' for inclusion (include_path='.:/opt/cpanel/ea-php56/root/usr/share/pear') in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 179
+[31-Aug-2017 21:46:24 UTC] PHP Warning:  strtoupper() expects parameter 1 to be string, array given in /home/cloudche/pro.cloudchecker.org/panel/buy/index2.php on line 181
